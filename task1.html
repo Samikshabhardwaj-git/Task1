@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basic Web Page</title>
+    <link rel="stylesheet" href="styleb.css">
+</head>
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <!-- Image -->
+     <div class="image-box">
+    <img src="parrot.avif" alt="parrot.avif">
+</div>
+    <p id="text">Click the button to change this text</p>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        function changeText() {
+            document.getElementById("text").innerHTML = "Text Changed Successfully!";
+        }
+    </script>
+
+</body>
+</html>
